@@ -1,0 +1,11 @@
+# Runtime storage created by LeadFormShield (rate-limit counters, duplicate fingerprints, secret key)
+/storage/
+
+# Logs
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
